@@ -42,6 +42,12 @@
 > remain separate from audio acceptance. They must not be republished without
 > a new explicit owner instruction.
 
+### Companion skill
+
+The [math explainer video skill](https://jeffreys-skills.md/skills/math-explainer-videos-end-to-end-with-franken-manim-frankentts?utm_source=github&utm_campaign=jeffs_math_explainer_videos) on Jeffrey's Skills.md teaches Claude Code, Codex and other
+coding agents to turn a math topic into a narrated 4K video like these, from storyboard and script to rendering and narration.
+It needs a paid subscription.
+
 ---
 
 ## TL;DR
